@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:oms;MODE=MySQL
+    username: sa
+    password: ""
+  jpa.hibernate.ddl-auto: create-drop
+  mvc.problemdetails.enabled: true
+app:
+  jwt-secret: test-only-secret-that-is-at-least-32-bytes
+  admin-email: admin@test.com
+  admin-password: admin-test-password
+  stripe-key: ""

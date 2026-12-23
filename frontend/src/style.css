@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --bg: #eef1f4; --ink: #17222e; --rule: #c3ccd6; --accent: #c2500a; }
+@media (prefers-color-scheme: dark) { :root { --bg: #141b23; --ink: #e6ebf0; --rule: #34414f; --accent: #ff8a3d; } }
+body { background: var(--bg); color: var(--ink); font: 16px/1.5 "IBM Plex Sans", "Segoe UI", sans-serif; }
+main { max-width: 56rem; margin: 0 auto; padding: 1rem; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border-bottom: 4px solid var(--accent); }
+.row, nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.line { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: .6rem 0; border-bottom: 1px solid var(--rule); }
+.line > :first-child { flex: 1; min-width: 12rem; }
+input, select, button { font: inherit; padding: .4rem .7rem; border: 1px solid var(--rule); border-radius: 3px; background: transparent; color: inherit; }
+button { cursor: pointer; border-color: var(--ink); }
+button[aria-current="true"] { background: var(--ink); color: var(--bg); }
+button:disabled { opacity: .4; }
+.low, .error { color: var(--accent); font-weight: 600; }
